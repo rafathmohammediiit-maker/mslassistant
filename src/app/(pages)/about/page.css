@@ -1,0 +1,125 @@
+.about-hero {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.05) 0%, rgba(99, 102, 241, 0.08) 100%);
+  padding: var(--spacing-2xl) 0;
+  border-bottom: 1px solid var(--color-light-grey);
+}
+
+.about-hero h1 {
+  font-size: 3rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.about-hero .hero-subtitle {
+  font-size: 1.2rem;
+  color: var(--color-slate-grey);
+}
+
+.about-vision {
+  padding: var(--spacing-2xl) 0;
+}
+
+.vision-timeline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-lg);
+  flex-wrap: wrap;
+}
+
+.timeline-item {
+  flex: 1;
+  min-width: 250px;
+}
+
+.timeline-marker {
+  font-family: var(--font-primary);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-pulse-violet);
+  margin-bottom: var(--spacing-md);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.timeline-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.timeline-card p {
+  font-size: 0.95rem;
+}
+
+.timeline-arrow {
+  font-size: 2rem;
+  color: var(--color-pulse-violet);
+  flex-shrink: 0;
+  margin: var(--spacing-md) 0;
+}
+
+.about-principles {
+  background: var(--color-light-grey-subtle);
+  padding: var(--spacing-2xl) 0;
+  margin: var(--spacing-2xl) 0;
+}
+
+.about-principles h2 {
+  text-align: center;
+  margin-bottom: var(--spacing-2xl);
+  font-size: 2.5rem;
+}
+
+.principles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.principles-grid .card {
+  text-align: center;
+}
+
+.principles-grid h3 {
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.about-mission {
+  text-align: center;
+  padding: var(--spacing-2xl) 0;
+  border-top: 1px solid var(--color-light-grey);
+}
+
+.about-mission h2 {
+  font-size: 2.25rem;
+  margin-bottom: var(--spacing-lg);
+}
+
+.about-mission p {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 2rem;
+  }
+
+  .vision-timeline {
+    flex-direction: column;
+  }
+
+  .timeline-arrow {
+    transform: rotate(90deg);
+  }
+
+  .about-principles h2 {
+    font-size: 2rem;
+  }
+
+  .about-mission h2 {
+    font-size: 1.75rem;
+  }
+}

@@ -1,0 +1,106 @@
+.persona-selector {
+  padding: var(--spacing-2xl) 0;
+  background: var(--color-clinical-white);
+}
+
+.persona-header {
+  text-align: center;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.persona-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.persona-header p {
+  font-size: 1.1rem;
+  color: var(--color-slate-grey);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.persona-tabs {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.persona-tab {
+  font-family: var(--font-primary);
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: var(--color-light-grey-subtle);
+  border: 2px solid var(--color-light-grey);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  color: var(--color-slate-grey);
+}
+
+.persona-tab:hover {
+  border-color: var(--color-pulse-violet);
+  background: var(--color-light-grey);
+}
+
+.persona-tab.active {
+  background: var(--color-pulse-violet);
+  color: white;
+  border-color: var(--color-pulse-violet);
+}
+
+.persona-content {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.05) 0%, rgba(20, 184, 166, 0.05) 100%);
+  padding: var(--spacing-xl);
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.persona-content h3 {
+  font-size: 1.75rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.pain-point {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--color-pulse-violet);
+  margin-bottom: var(--spacing-md);
+}
+
+.focus {
+  font-size: 1rem;
+  color: var(--color-slate-grey);
+  margin-bottom: var(--spacing-lg);
+}
+
+.persona-content a {
+  text-decoration: none;
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .persona-header h2 {
+    font-size: 2rem;
+  }
+
+  .persona-tabs {
+    gap: var(--spacing-sm);
+  }
+
+  .persona-tab {
+    padding: var(--spacing-sm) var(--spacing-md);
+    font-size: 0.9rem;
+  }
+
+  .persona-content {
+    padding: var(--spacing-lg);
+  }
+
+  .persona-content h3 {
+    font-size: 1.5rem;
+  }
+}

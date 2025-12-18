@@ -1,0 +1,108 @@
+.solutions-hero {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.05) 0%, rgba(99, 102, 241, 0.08) 100%);
+  padding: var(--spacing-2xl) 0;
+  border-bottom: 1px solid var(--color-light-grey);
+}
+
+.solutions-hero h1 {
+  font-size: 3rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.solutions-hero .hero-subtitle {
+  font-size: 1.2rem;
+  color: var(--color-slate-grey);
+  max-width: 600px;
+}
+
+.solutions-content {
+  padding: var(--spacing-2xl) 0;
+}
+
+.solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.solution-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.solution-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  height: 100%;
+  position: relative;
+  cursor: pointer;
+}
+
+.solution-icon {
+  font-size: 3rem;
+  line-height: 1;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(20, 184, 166, 0.1) 100%);
+  border-radius: var(--radius-lg);
+}
+
+.solution-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.solution-description {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-pulse-violet);
+  margin-bottom: var(--spacing-md);
+}
+
+.solution-features {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  flex-grow: 1;
+  margin-bottom: var(--spacing-md);
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: 0.9rem;
+  color: var(--color-slate-grey);
+}
+
+.feature-bullet {
+  color: var(--color-signal-teal);
+  font-weight: 600;
+}
+
+.solution-cta {
+  font-family: var(--font-primary);
+  font-weight: 600;
+  color: var(--color-pulse-violet);
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.solution-card:hover .solution-cta {
+  color: var(--color-bio-deep-blue);
+  transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+  .solutions-hero h1 {
+    font-size: 2rem;
+  }
+
+  .solutions-grid {
+    grid-template-columns: 1fr;
+  }
+}
